@@ -368,21 +368,91 @@
         }
 
         @media (max-width: 900px) {
+            h1 {
+                font-size: 1.8em;
+                margin-bottom: 20px;
+            }
+
+            .main-card {
+                padding: 24px 20px;
+                border-radius: 20px;
+            }
+
             .content-wrapper {
                 flex-direction: column;
-                gap: 30px;
+                gap: 24px;
+                min-height: unset;
+            }
+
+            .button-section {
+                flex: unset;
+                width: 100%;
+                gap: 16px;
             }
 
             .divider {
-                width: 300px;
+                width: 80%;
                 height: 2px;
                 background: linear-gradient(to right, transparent, rgba(0, 102, 204, 0.3), transparent);
             }
 
             .big-button {
-                width: 250px;
-                height: 250px;
-                font-size: 1.8em;
+                width: 220px;
+                height: 220px;
+                font-size: 1.6em;
+            }
+
+            .image-section {
+                min-height: 260px;
+                width: 100%;
+            }
+
+            .result-image {
+                max-height: 300px;
+            }
+
+            .reset-button {
+                padding: 14px 40px;
+                font-size: 1.1em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 12px;
+            }
+
+            h1 {
+                font-size: 1.4em;
+                margin-bottom: 14px;
+            }
+
+            .main-card {
+                padding: 18px 14px;
+                border-radius: 16px;
+            }
+
+            .big-button {
+                width: 180px;
+                height: 180px;
+                font-size: 1.3em;
+            }
+
+            .click-counter {
+                font-size: 2.2em;
+            }
+
+            .message-box {
+                font-size: 0.95em;
+                padding: 10px 16px;
+            }
+
+            .image-section {
+                min-height: 200px;
+            }
+
+            .result-image {
+                max-height: 240px;
             }
         }
     </style>
